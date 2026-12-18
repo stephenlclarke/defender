@@ -11,6 +11,8 @@ XVFB_RUN ?= xvfb-run
 VULKANINFO ?= vulkaninfo
 UNAME_S ?= $(shell uname -s)
 DOCS_MARKDOWN := README.md CONTRIBUTING.md SUPPORT.md SECURITY.md CODE_OF_CONDUCT.md $(wildcard docs/*.md)
+
+.PHONY: app-icon
 RELEASE_TARGET ?= aarch64-apple-darwin
 RELEASE_VERSION ?= dev-local
 README_GAMEPLAY_IMAGE ?= docs/defender.png
@@ -34,6 +36,7 @@ help:
 		"  make sq-ci                       Generate SonarCloud coverage artifacts" \
 		"  make sq                          Run local Sonar scan after coverage" \
 		"  make readme-media                Regenerate committed README media" \
+		"  make app-icon                    Generate icons from the embedded lander sprite" \
 		"  make readme-media-check          Verify committed README media is current" \
 		"  make docs-lint                   Lint Markdown docs" \
 		"  make diff-check                  Check whitespace in the working diff" \
@@ -146,6 +149,9 @@ actor-wgpu-smoke:
 	$(CARGO) run -- --actor-wgpu-smoke
 
 live-smoke: smoke-wgpu
+
+app-icon:
+	$(CARGO) run --quiet --example generate_app_icon
 
 readme-gameplay-image:
 	$(CARGO) run --quiet --example generate_readme_media -- --gameplay "$(README_GAMEPLAY_IMAGE)"

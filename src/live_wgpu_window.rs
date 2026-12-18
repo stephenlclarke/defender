@@ -1,3 +1,26 @@
+fn app_window_icon() -> anyhow::Result<winit::window::Icon> {
+    let source = std::io::Cursor::new(include_bytes!("../assets/icons/window.png"));
+    let mut reader = png::Decoder::new(source)
+        .read_info()
+        .context("reading app icon")?;
+    let mut pixels = vec![
+        0;
+        reader
+            .output_buffer_size()
+            .context("app icon buffer size")?
+    ];
+    let frame = reader
+        .next_frame(&mut pixels)
+        .context("decoding app icon")?;
+    anyhow::ensure!(
+        frame.color_type == png::ColorType::Rgba,
+        "app icon must be RGBA"
+    );
+    pixels.truncate(frame.buffer_size());
+    winit::window::Icon::from_rgba(pixels, frame.width, frame.height)
+        .context("creating app window icon")
+}
+
 #[cfg(all(not(test), not(coverage)))]
 fn run_actor_live_app(
     input_profile: LiveInputProfile,
@@ -82,6 +105,7 @@ impl ActorLiveApp {
                 .create_window(
                     Window::default_attributes()
                         .with_title("Defender Actor Runtime")
+                        .with_window_icon(Some(app_window_icon()?))
                         .with_inner_size(LogicalSize::new(
                             f64::from(INITIAL_WINDOW_WIDTH),
                             f64::from(INITIAL_WINDOW_HEIGHT),

@@ -20,6 +20,11 @@ mod tests {
     };
 
     #[test]
+    fn embedded_lander_icon_decodes_for_the_native_window() {
+        super::app_window_icon().expect("embedded lander PNG must be a valid native window icon");
+    }
+
+    #[test]
     fn live_smoke_report_formats_current_cli_output() {
         let report = LiveSmokeReport {
             render_path: "actor_game",

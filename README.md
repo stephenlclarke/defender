@@ -1,19 +1,34 @@
 # Defender
 
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=bugs)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=coverage)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender)
-![Repo Visitors](https://visitor-badge.laobi.icu/badge?page_id=stephenlclarke.defender)
+<!-- markdownlint-disable MD033 -->
+<p>
+  <img align="left" hspace="20" src="assets/icons/defender.png" width="200" height="200" alt="Defender icon: the actual green and yellow lander sprite from the game" />
+  <a href="https://github.com/stephenlclarke/defender/actions/workflows/ci.yml?query=branch%3Amain"><img alt="CI" src="https://github.com/stephenlclarke/defender/actions/workflows/ci.yml/badge.svg?branch=main" /></a>
+  <a href="https://github.com/stephenlclarke/defender/actions/workflows/release.yml"><img alt="Desktop binaries" src="https://github.com/stephenlclarke/defender/actions/workflows/release.yml/badge.svg" /></a>
+  <a href="https://github.com/stephenlclarke/defender/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stephenlclarke/defender" /></a>
+  <a href="#platform-support"><img alt="macOS 11 or later, ARM64" src="https://img.shields.io/badge/macOS-11%2B%20ARM64-lightgrey?logo=apple" /></a>
+  <a href="#platform-support"><img alt="Windows 10 or later, x86-64" src="https://img.shields.io/badge/Windows-10%2B%20x86--64-lightgrey" /></a>
+</p>
 
----
+<p>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Quality Gate Status" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=alert_status" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Coverage" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=coverage" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Bugs" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=bugs" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Code Smells" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=code_smells" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Security Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=security_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Maintainability Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=sqale_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Duplicated Lines" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=duplicated_lines_density" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Lines of Code" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=ncloc" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Reliability Rating" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=reliability_rating" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Vulnerabilities" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=vulnerabilities" /></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=stephenlclarke_defender"><img alt="Technical Debt" src="https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_defender&amp;metric=sqale_index" /></a>
+</p>
+
+<p>
+  <img alt="Repo Visitors" src="https://visitor-badge.laobi.icu/badge?page_id=stephenlclarke.defender" />
+</p>
+<br clear="left" />
+<!-- markdownlint-enable MD033 -->
 
 This repository is a native Rust reimplementation of Williams' `Defender`
 arcade game.
@@ -111,6 +126,7 @@ Important Makefile targets:
 - `make readme-attract-sequence`: regenerate `docs/start-sequence.gif`.
 - `make readme-media`: regenerate both committed README media files.
 - `make readme-media-check`: verify committed README media is current.
+- `make app-icon`: regenerate the app and README icons from the actual lander sprite.
 - `make ci`: run non-graphical CI checks and coverage.
 - `make ci-smoke`: run CI smoke checks; Linux CI wraps this with `xvfb-run`.
 - `make ci-doctor`: check CI coverage and smoke prerequisites.
