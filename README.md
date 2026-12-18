@@ -30,6 +30,8 @@
 <br clear="left" />
 <!-- markdownlint-enable MD033 -->
 
+---
+
 This repository is a native Rust reimplementation of Williams' `Defender`
 arcade game.
 
